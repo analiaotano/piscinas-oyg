@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+
+  <title>PISCINAS OYG | Construcción de Piscinas en Goya Corrientes</title>
+
+  <meta name="description" content="Construcción de piscinas en Goya Corrientes. Diseño, obra y mantenimiento profesional. Presupuesto rápido por WhatsApp.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+    body{background:#f8fafc;color:#0f172a;}
+
+    /* HEADER */
+    header{
+      position:fixed;
+      width:100%;
+      top:0;
+      left:0;
+      z-index:100;
+      display:flex;
+      justify-content:space-between;
+      padding:18px 60px;
+      background:rgba(15,23,42,0.85);
+      backdrop-filter:blur(10px);
+      color:white;
+    }
+
+    nav a{
+      margin-left:20px;
+      color:white;
+      text-decoration:none;
+      font-weight:500;
+      transition:0.2s;
+    }
+
+    nav a:hover{color:#38bdf8;}
+
+    /* HERO VIDEO */
+    .hero{
+      height:100vh;
+      position:relative;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+      overflow:hidden;
+    }
+
+    .hero video{
+      position:absolute;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      z-index:-2;
+    }
+
+    .overlay{
+      position:absolute;
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.55);
+      z-index:-1;
+    }
+
+    .hero-content{
+      max-width:700px;
+      padding:20px;
+      animation:fadeUp 1s ease;
+    }
+
+    .hero h1{
+      font-size:3.2rem;
+      font-weight:700;
+    }
+
+    .hero span{color:#38bdf8;}
+
+    .hero p{
+      margin-top:15px;
+      opacity:0.9;
+    }
+
+    .btn{
+      margin-top:25px;
+      padding:14px 28px;
+      background:#38bdf8;
+      color:#0f172a;
+      border:none;
+      border-radius:10px;
+      font-weight:700;
+      cursor:pointer;
+      transition:0.2s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:80px 60px;
+    }
+
+    h2{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:2rem;
+    }
+
+    /* GALERIA */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:14px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:12px;
+      transition:0.3s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.04);
+    }
+
+    /* SERVICIOS */
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      padding:22px;
+      border-radius:12px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.06);
+      transition:0.2s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    /* STATS */
+    .stats{
+      display:flex;
+      justify-content:space-around;
+      background:#38bdf8;
+      color:#0f172a;
+      padding:50px;
+      text-align:center;
+      font-weight:700;
+    }
+
+    .stats h3{
+      font-size:2rem;
+    }
+
+    /* CTA */
+    .cta{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:70px;
+      border-radius:15px;
+    }
+
+    .cta a{
+      display:inline-block;
+      margin-top:20px;
+      padding:15px 30px;
+      background:#38bdf8;
+      color:#0f172a;
+      font-weight:700;
+      border-radius:10px;
+      text-decoration:none;
+    }
+
+    iframe{
+      width:100%;
+      height:380px;
+      border:none;
+      border-radius:12px;
+    }
+
+    footer{
+      text-align:center;
+      padding:25px;
+      background:#0f172a;
+      color:white;
+    }
+
+    .whatsapp{
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25D366;
+      color:white;
+      padding:16px;
+      border-radius:50%;
+      font-size:18px;
+      text-decoration:none;
+    }
+
+    @keyframes fadeUp{
+      from{opacity:0;transform:translateY(20px);}
+      to{opacity:1;transform:translateY(0);}
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>PISCINAS OYG</h2>
+  <nav>
+    <a href="#obras">Obras</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <!-- VIDEO DE AGUA -->
+  <video autoplay muted loop>
+    <source src="https://cdn.coverr.co/videos/coverr-swimming-pool-water-1602/1080p.mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1>Construimos <span>piscinas de alto nivel</span></h1>
+    <p>Empresa líder en Goya, Corrientes. Diseño, obra y mantenimiento profesional.</p>
+    <button class="btn" onclick="goContact()">Pedir presupuesto</button>
+  </div>
+</section>
+
+<section id="obras">
+  <h2>Obras realizadas</h2>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1560448075-bb4caa6d1c6c">
+    <img src="https://images.unsplash.com/photo-1599619351208-3e6c839d6828">
+    <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+    <img src="https://images.unsplash.com/photo-1505691723518-36a5ac3b2d7d">
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+    <img src="https://images.unsplash.com/photo-1529290130-4ca3753253ae">
+  </div>
+</section>
+
+<section id="servicios">
+  <h2>Servicios profesionales</h2>
+
+  <div class="services">
+    <div class="card"><h3>Construcción completa</h3><p>Obras llave en mano</p></div>
+    <div class="card"><h3>Piscinas modernas</h3><p>Diseño personalizado</p></div>
+    <div class="card"><h3>Reformas</h3><p>Renovación total</p></div>
+    <div class="card"><h3>Mantenimiento</h3><p>Cuidado profesional</p></div>
+  </div>
+</section>
+
+<div class="stats">
+  <div><h3>+150</h3><p>Proyectos</p></div>
+  <div><h3>10+</h3><p>Años</p></div>
+  <div><h3>100%</h3><p>Clientes satisfechos</p></div>
+</div>
+
+<section id="ubicacion">
+  <h2>Estamos en Goya, Corrientes</h2>
+  <iframe src="https://www.google.com/maps?q=Goya+Corrientes&output=embed"></iframe>
+</section>
+
+<section class="cta" id="contacto">
+  <h2>¿Querés tu piscina soñada?</h2>
+  <p>Respuesta inmediata por WhatsApp</p>
+
+  <a href="https://wa.me/5493777735498?text=Hola%20PISCINAS%20OYG%2C%20quiero%20cotizar%20una%20piscina">
+    Contactar ahora
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 PISCINAS OYG - Goya Corrientes</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5493777735498">💬</a>
+
+<script>
+function goContact(){
+  document.querySelector("#contacto").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
